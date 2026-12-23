@@ -1,4 +1,4 @@
-![Header](https://github.com/VictorvarTIC/VictorvarTIC/blob/main/assets/img.webp)
+![Header](https://github.com/victor-vartic/victor-vartic/blob/main/assets/img.webp)
 
 ## Results-oriented software testing and quality assurance engineer with experience in client-oriented international and private companies in financial insurance technology, e-commerce, internet marketplaces, i-food projects and in quality control and organization of project implementation
 
@@ -8,7 +8,7 @@
 - [Diploma](https://drive.google.com/file/d/1lRdF4KMsXJQg-_8S4Qh_IIi3FNjNdKql/view?usp=share_link)
 
 ## Tools 
-![Jira](https://github.com/VictorvarTIC/VictorvarTIC/blob/main/assets/Jira-090909.svg)
+![Jira](https://github.com/victor-vartic/victor-vartic/blob/main/assets/Jira-090909.svg)
 ![Postman](https://img.shields.io/badge/Postman-090909?style=for-the-badge&logo=postman&logoColor=f76935)
 ![Selenium](https://img.shields.io/badge/-Selenium-090909?style=for-the-badge&logo=Selenium&logoColor=1CD018)
 ![SQL](https://img.shields.io/badge/MySQL-090909?style=for-the-badge&logo=mysql&logoColor=00618a)
