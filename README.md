@@ -17,4 +17,4 @@ QA Automation Engineer from Chisinau. I test payment logic in fintech and build 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/victor-vartic/) · [CV](https://drive.google.com/file/d/1M7k5IuoMwIc-jz2kQtd_mS_9cSHduMs2/view) · vartic.victor@gmail.com
+[LinkedIn](https://www.linkedin.com/in/victor-vartic/) · [CV](https://drive.google.com/file/d/1GNTDcn1ybdIfis3M95f77eCcT2-4Ux6I/view) · vartic.victor@gmail.com
